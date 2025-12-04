@@ -7,7 +7,7 @@ const reels = [
     isliked: false,
     commentCount: "499",
     caption: 'Never fold, Never back down"',
-    video: "./Reels-data/1.mp4.mp4",  
+    video: "./1.mp4.mp4",  
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "49",
     isFollowed: true
@@ -20,7 +20,7 @@ const reels = [
      isliked: true,
     commentCount: "789",
     caption: "Me with Who",
-    video: "./Reels-data/2.mp4.mp4",
+    video: "./2.mp4.mp4",
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "99",
     isFollowed: false
@@ -32,7 +32,7 @@ const reels = [
      isliked: false,
     commentCount: "699",
     caption: 'Top 10 Sad Songs"',
-    video: "./Reels-data/3.mp4.mp4",
+    video: "./3.mp4.mp4",
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "69",
     isFollowed: true
@@ -45,7 +45,7 @@ const reels = [
      isliked: true,
     commentCount: "899",
     caption: "Midoriya~king",
-    video: "./Reels-data/4.mp4.mp4",
+    video: "./4.mp4.mp4",
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "89",
     isFollowed: false
@@ -57,7 +57,7 @@ const reels = [
      isliked: false,
     commentCount: "890",
     caption: "When you realize you are just a side character in everyone's life",
-    video: "./Reels-data/5.mp4.mp4",
+    video: "./5.mp4.mp4",
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "99",
     isFollowed: true
@@ -69,7 +69,7 @@ const reels = [
        isliked: true,
     commentCount: "992",
     caption: "Find Peace in Golden Days of Punjab",
-    video: "./Reels-data/6.mp4.mp4",
+    video: "./6.mp4.mp4",
     userProfile: "https://plus.unsplash.com/premium_photo-1673292293042-cafd9c8a3ab3?w=1000&auto=format&fit=crop&q=60",
     shareCount: "150",
     isFollowed: true
